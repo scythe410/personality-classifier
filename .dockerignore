@@ -1,0 +1,12 @@
+# Keep the build context (and image) small.
+.venv/
+venv/
+env/
+.git/
+.gitignore
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+notebooks/
+.DS_Store

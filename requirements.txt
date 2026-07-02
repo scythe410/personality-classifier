@@ -1,0 +1,22 @@
+# ML stack pinned to the versions that produced models/pipeline.joblib
+# (metadata.json records sklearn_version 1.9.0) so the artifact unpickles and
+# predicts identically wherever the image is rebuilt.
+scikit-learn==1.9.0
+numpy==2.5.0
+scipy==1.18.0
+pandas==3.0.3
+joblib==1.5.3
+
+# Notebook / plotting (training only)
+matplotlib
+seaborn
+jupyter
+
+# API
+fastapi
+uvicorn
+pydantic
+
+# Tests
+httpx
+pytest
